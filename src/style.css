@@ -1,0 +1,167 @@
+body {
+    background-color: #202024;
+    font-family: "Source Sans Pro", sans-serif;
+    color: rgba(255, 255, 255, 0.75);
+}
+
+.bannerContainer {
+    position: relative;
+}
+
+.banner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.bannerIcon {
+    object-fit: cover;
+    height: 40em;
+    width: 90%;
+    transition: background-image 1s;
+}
+
+.banner > div {
+    position: absolute;
+    bottom: 0;
+    margin-bottom: 1em;
+    display: flex;
+    gap: 1em;
+}
+
+.navBtn {
+    padding: 1em;
+    background-color: rgba(184, 184, 184, 0.692);
+    border-radius: 50%;
+    transition: background-color 0.3s;
+}
+
+.navBtn.active {
+    background-color: rgb(255, 255, 255);
+}
+
+.navBtn:hover {
+    background-color: rgb(255, 255, 255);
+}
+
+.thumbnails {
+    display: flex;
+    justify-content: center;
+    gap: 2em;
+    padding: 3em;
+    flex-wrap: wrap;
+    flex-grow: 1;
+}
+
+.box {
+    display: flex;
+    border-radius: 0.3em;
+    flex-direction: column;
+    align-items: center;
+    background: #2c2c32;
+    width: 30em;
+    gap: 1em;
+    overflow: hidden;
+}
+
+.box img {
+    width: 30em;
+    object-fit: cover;
+    height: 25em;
+}
+
+.box .title {
+    font-weight: 600;
+    font-size: 1.3em;
+}
+
+.box .desc {
+    font-weight: 100;
+    font-size: 0.8em;
+}
+
+.box button {
+    border: none;
+    border-radius: 0.3em;
+    width: 90%;
+    font-size: 1em;
+    color: white;
+    padding: 0.7em;
+    margin-bottom: 2em;
+}
+
+.footer {
+    background-color: #1b1b1f;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1em;
+    align-items: center;
+    margin-left: 25%;
+    margin-right: 25%;
+    padding: 5em;
+}
+
+.sigla {
+    content: url("./assets/RDR SIGLA MARE.jpg");
+    width: 25em;
+}
+
+.descr {
+    
+    text-align: center;
+    line-height: 1.5em;
+}
+
+.icons {
+    list-style: none;
+    display: flex;
+    gap: 1em;
+    padding: 0;
+}
+ 
+.icons a {
+    padding: 1em;
+    border-radius: 3em;
+    border: 1px solid #808080;
+    width: 1.5em;
+    transition: filter 0.2s;
+}
+
+.facebook {
+    content: url(assets/facebook-176-svgrepo-com.svg);
+    filter: brightness(0) saturate(100%) invert(20%) sepia(6%) saturate(257%) hue-rotate(202deg) brightness(86%) contrast(95%);
+}
+
+.facebook:hover {
+    filter: brightness(0) saturate(100%) invert(99%) sepia(0%) saturate(2%) hue-rotate(152deg) brightness(112%) contrast(101%);
+}
+
+.insta {
+    content: url(assets/instagram-svgrepo-com.svg);
+    filter: brightness(0) saturate(100%) invert(20%) sepia(6%) saturate(257%) hue-rotate(202deg) brightness(86%) contrast(95%);
+}
+
+.insta:hover {
+    filter: brightness(0) saturate(100%) invert(99%) sepia(0%) saturate(2%) hue-rotate(152deg) brightness(112%) contrast(101%);
+}
+
+.mail {
+    content: url(assets/mail-free-material-svgrepo-com.svg);
+    filter: brightness(0) saturate(100%) invert(20%) sepia(6%) saturate(257%) hue-rotate(202deg) brightness(86%) contrast(95%);
+}
+
+.mail:hover {
+    filter: brightness(0) saturate(100%) invert(99%) sepia(0%) saturate(2%) hue-rotate(152deg) brightness(112%) contrast(101%);
+}
+
+.transition-in {
+
+}
+
+.transition-out {
+    
+}

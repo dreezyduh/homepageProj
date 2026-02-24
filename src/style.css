@@ -100,8 +100,6 @@ body {
     justify-content: center;
     gap: 1em;
     align-items: center;
-    margin-left: 25%;
-    margin-right: 25%;
     padding: 5em;
 }
 
@@ -111,7 +109,6 @@ body {
 }
 
 .descr {
-    
     text-align: center;
     line-height: 1.5em;
 }
@@ -158,10 +155,21 @@ body {
     filter: brightness(0) saturate(100%) invert(99%) sepia(0%) saturate(2%) hue-rotate(152deg) brightness(112%) contrast(101%);
 }
 
-.transition-in {
 
+@media (max-width: 600px) {
+    .container { 
+        padding: 1em;
+    }
+
+    .bannerIcon {
+        height: 30em;
+        width: 100%;
+    }
 }
 
-.transition-out {
-    
+@media (min-width: 1000px) {
+    .container { 
+        margin-left: 25%;
+        margin-right: 25%;
+    }
 }

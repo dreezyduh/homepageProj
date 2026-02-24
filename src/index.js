@@ -104,6 +104,7 @@ const list = {
     }
 }
 
+
 const btnColors = ["#70c7be", "#7f92cf", "#9d7ed0"];
 const obj = Object.values(list)
 for (let i = 0; i < obj.length; i++) {
